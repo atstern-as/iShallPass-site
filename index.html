@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>iShallPass – your garage door, from the driver's seat</title>
 <meta name="description" content="iShallPass opens and closes your iSmartGate garage door from the car's screen. For cars with Google built-in (Android Automotive OS), tested in Polestar 4 and Polestar 2.">
+<link rel="canonical" href="https://ishallpass.atstern.com/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2127">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -250,6 +256,25 @@
 
   .privacy p { max-width: 40em; color: var(--muted); }
 
+  /* ---------- Sister app ---------- */
+  .sister {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 28px;
+    border-radius: 18px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    color: inherit;
+    text-decoration: none;
+    max-width: 44em;
+  }
+  .sister:hover { border-color: var(--orange); }
+  .sister svg { width: 56px; height: 56px; flex: none; }
+  .sister-name { display: block; font: 700 1.5rem/1.1 "Barlow Condensed", sans-serif; margin: 0 0 4px; color: var(--ink); }
+  .sister-desc { display: block; color: var(--muted); }
+  .sister .more { color: var(--orange-ink); font-weight: 600; white-space: nowrap; margin-left: auto; }
+
   footer {
     border-top: 1px solid var(--line);
     padding: 32px 0 48px;
@@ -262,6 +287,10 @@
     .hero { grid-template-columns: 1fr; gap: 40px; padding-bottom: 64px; }
     .features, .split { grid-template-columns: 1fr; }
     .split { gap: 40px; }
+  }
+  @media (max-width: 560px) {
+    .sister { flex-wrap: wrap; }
+    .sister .more { margin-left: 0; }
   }
   @media (prefers-reduced-motion: reduce) {
     .door { transition: none; }
@@ -512,6 +541,30 @@
     </p>
   </section>
 
+  <!-- ---------- Also from atStern ---------- -->
+  <section aria-labelledby="also">
+    <h2 id="also">
+      <span class="en">Also from atStern</span>
+      <span class="no">Også fra atStern</span>
+    </h2>
+    <a class="sister" href="https://ishallnotslip.atstern.com">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 1.5L12 22.5 M2.91 6.75L21.09 17.25 M2.91 17.25L21.09 6.75 M12 6.4L9.47 4.12 M12 6.4L14.53 4.12 M7.15 9.2L3.92 10.25 M7.15 9.2L6.44 5.87 M7.15 14.8L6.44 18.13 M7.15 14.8L3.92 13.75 M12 17.6L14.53 19.88 M12 17.6L9.47 19.88 M16.85 14.8L20.08 13.75 M16.85 14.8L17.56 18.13 M16.85 9.2L17.56 5.87 M16.85 9.2L20.08 10.25" fill="none" stroke="#F47B20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>
+        <span class="sister-name">iShallNotSlip</span>
+        <span class="sister-desc">
+          <span class="en">The real outdoor and road surface temperature where you drive, with a warning when there is a risk of frost. For cars with Google built-in in Norway and Sweden.</span>
+          <span class="no">Riktig ute- og veibanetemperatur der du kjører, med varsel når det er fare for frost. For biler med Google innebygd i Norge og Sverige.</span>
+        </span>
+      </span>
+      <span class="more">
+        <span class="en">Read more →</span>
+        <span class="no">Les mer →</span>
+      </span>
+    </a>
+  </section>
+
 </div>
 
 <footer>
@@ -519,6 +572,10 @@
     <p>
       <span class="en">iShallPass is made by atStern AS. Contact: <a href="mailto:support@atstern.com">support@atstern.com</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></span>
       <span class="no">iShallPass er laget av atStern AS. Kontakt: <a href="mailto:support@atstern.com">support@atstern.com</a> · <a href="privacy.html">Personvernerklæring</a> · <a href="terms.html">Bruksvilkår</a></span>
+    </p>
+    <p>
+      <span class="en">Also from atStern: <a href="https://ishallnotslip.atstern.com">iShallNotSlip</a> – frost warnings for your car.</span>
+      <span class="no">Også fra atStern: <a href="https://ishallnotslip.atstern.com">iShallNotSlip</a> – frostvarsel i bilen.</span>
     </p>
     <p>
       <span class="en">iShallPass is an independent app and is not affiliated with iSmartGate or Polestar. iSmartGate and Polestar are trademarks of their respective owners.</span>
